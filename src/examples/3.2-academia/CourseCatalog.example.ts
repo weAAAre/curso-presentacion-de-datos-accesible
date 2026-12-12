@@ -33,11 +33,11 @@ export const courseCatalogExample: ExampleDefinition = {
       problem:
         'Toda la card es un enlace y el botón está dentro. El enlace se anuncia con todo el texto de la card, y los cuatro botones se llaman igual: «Guardar».',
       solution:
-        'El enlace va solo en el título y el botón queda al lado, con el nombre del curso. Un pseudoelemento hace que toda la card siga respondiendo al clic.',
+        'El enlace va solo en el título y el botón queda al lado, con el nombre del curso. Así el texto se puede seleccionar y pulsar junto a «Guardar» no abre el curso por error.',
       before:
         '<a href="/cursos/excel" class="card">\n  <span>Excel desde cero</span>\n  <p>12 horas · En línea</p>\n  <button>Guardar</button>\n</a>',
       after:
-        '<li class="card">\n  <h2><a href="/cursos/excel">Excel desde cero</a></h2>\n  <p>12 horas · En línea</p>\n  <button>Guardar\n    <span class="visually-hidden">Excel desde cero</span>\n  </button>\n</li>\n\n.card__link::after { position: absolute; inset: 0; }',
+        '<li class="card">\n  <h2><a href="/cursos/excel">Excel desde cero</a></h2>\n  <p>12 horas · En línea</p>\n  <button>Guardar\n    <span class="visually-hidden">Excel desde cero</span>\n  </button>\n</li>',
     },
     {
       id: 'order',
