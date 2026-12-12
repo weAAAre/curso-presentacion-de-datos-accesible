@@ -17,10 +17,10 @@ export function BrumaLogo() {
       viewBox="0 0 32 32"
       className="bruma-site__logo"
     >
-      <rect width="32" height="32" rx="8" fill="#134e4a" />
-      <rect x="6" y="7" width="9" height="7" rx="2" fill="#99f6e4" />
+      <rect width="32" height="32" rx="8" fill="#3730a3" />
+      <rect x="6" y="7" width="9" height="7" rx="2" fill="#a5b4fc" />
       <rect x="6" y="17" width="20" height="8" rx="2" fill="#ffffff" />
-      <rect x="18" y="7" width="8" height="7" rx="2" fill="#5eead4" />
+      <rect x="18" y="7" width="8" height="7" rx="2" fill="#c7d2fe" />
     </svg>
   )
 }
@@ -53,7 +53,8 @@ export function BrumaSummary({
       <li>
         <span className="bruma-site__summary-label">Documentación</span>
         <span className="bruma-site__summary-value">
-          {totalCount} elementos ({visibleCount} visibles)
+          <span className="bruma-site__mono">{totalCount}</span> elementos (
+          <span className="bruma-site__mono">{visibleCount}</span> visibles)
         </span>
       </li>
       <li>
@@ -62,7 +63,9 @@ export function BrumaSummary({
       </li>
       <li>
         <span className="bruma-site__summary-label">Próxima entrega</span>
-        <span className="bruma-site__summary-value">20 de diciembre</span>
+        <span className="bruma-site__summary-value">
+          <span className="bruma-site__mono">20</span> de diciembre
+        </span>
       </li>
     </ul>
   )
@@ -142,7 +145,8 @@ export function BrumaExtras({ main }: { main: string }) {
             {activity.map((entry) => (
               <li key={`${entry.when}-${entry.who}`}>
                 <p className="bruma-site__activity-meta">
-                  <strong>{entry.who}</strong> · {entry.when}
+                  <strong>{entry.who}</strong> ·{' '}
+                  <span className="bruma-site__mono">{entry.when}</span>
                 </p>
                 <p>{entry.text}</p>
               </li>

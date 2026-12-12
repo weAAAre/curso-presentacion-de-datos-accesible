@@ -308,37 +308,37 @@ export function DocumentTreegrid({ fixed }: ExamplePageProps) {
   return (
     <div className={`treegrid-site${fixed ? '' : ' treegrid-site--barrier'}`}>
       <header className="treegrid-site__header">
-        <div className="treegrid-site__topbar">
-          <p className="treegrid-site__client">
-            Ayuntamiento de Ribera · Contrato 2026-WEB
-          </p>
-          <p className="treegrid-site__client-tag">Espacio cliente</p>
-        </div>
-        <div className="treegrid-site__header-row">
-          <p className="treegrid-site__brand">
-            <BrumaLogo />
-            Estudio Bruma
-          </p>
-          <nav aria-label="Principal" className="treegrid-site__nav">
-            <a href={mainHref}>Proyectos</a>
-            <a href={mainHref} aria-current="page">
-              Documentos
-            </a>
-            <a href={mainHref}>Equipo</a>
-          </nav>
-          <BrumaUser />
-        </div>
+        <p className="treegrid-site__brand">
+          <BrumaLogo />
+          Estudio Bruma
+        </p>
+        <nav aria-label="Principal" className="treegrid-site__nav">
+          <a href={mainHref}>Proyectos</a>
+          <a href={mainHref} aria-current="page">
+            Documentos
+          </a>
+          <a href={mainHref}>Equipo</a>
+        </nav>
+        <BrumaUser />
       </header>
       <main id={`${id}-main`} className="treegrid-site__main">
-        <p className="treegrid-site__crumbs">
-          Proyectos › Ayuntamiento de Ribera › Web municipal
-        </p>
-        <h1>Proyecto «Web municipal»</h1>
-        <p id={helpId} className="treegrid-site__intro" data-fix="keyboard">
-          {fixed
-            ? 'Usa las flechas arriba y abajo para cambiar de fila, derecha para desplegar o entrar en las celdas, e izquierda para plegar o subir de nivel.'
-            : 'Repositorio compartido con las carpetas y archivos de cada fase del proyecto.'}
-        </p>
+        <div className="treegrid-site__top">
+          <div>
+            <p className="treegrid-site__crumbs">
+              Proyectos › Ayuntamiento de Ribera › Web municipal
+            </p>
+            <h1>Proyecto «Web municipal»</h1>
+            <p id={helpId} className="treegrid-site__intro" data-fix="keyboard">
+              {fixed
+                ? 'Usa las flechas arriba y abajo para cambiar de fila, derecha para desplegar o entrar en las celdas, e izquierda para plegar o subir de nivel.'
+                : 'Repositorio compartido con las carpetas y archivos de cada fase del proyecto.'}
+            </p>
+          </div>
+          <p className="treegrid-site__contract">
+            <span>Espacio cliente</span>
+            <span className="bruma-site__mono">Contrato 2026-WEB</span>
+          </p>
+        </div>
         <BrumaSummary
           totalCount={totalNodeCount}
           visibleCount={visibleRows.length}
@@ -456,7 +456,12 @@ export function DocumentTreegrid({ fixed }: ExamplePageProps) {
                       </span>
                     </td>
                     <td {...cellProps(row.id, 2)}>{row.owner}</td>
-                    <td {...cellProps(row.id, 3)}>{row.updated}</td>
+                    <td
+                      className="treegrid-site__updated"
+                      {...cellProps(row.id, 3)}
+                    >
+                      {row.updated}
+                    </td>
                   </tr>
                 )
               })}
