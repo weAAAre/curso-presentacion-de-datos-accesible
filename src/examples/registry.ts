@@ -9,6 +9,7 @@ import { jobBoardExample } from './4.4-empleo/JobBoard.example'
 import { classTimetableExample } from './5.1-horario/ClassTimetable.example'
 import { courtBookingExample } from './5.2-pistas/CourtBooking.example'
 import { subscriptionsExample } from './5.3-suscripciones/Subscriptions.example'
+import { documentTreegridExample } from './5.4-carpetas/DocumentTreegrid.example'
 import type { ExampleDefinition } from './types'
 
 /** Única fuente de las páginas de ejemplo, en el orden del curso. */
@@ -24,4 +25,5 @@ export const exampleRegistry: ExampleDefinition[] = [
   classTimetableExample,
   courtBookingExample,
   subscriptionsExample,
+  documentTreegridExample,
 ]
