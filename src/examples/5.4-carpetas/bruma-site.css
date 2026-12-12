@@ -1,0 +1,332 @@
+/* Secciones de Estudio Bruma. Usa las variables declaradas en .treegrid-site. */
+.bruma-site__logo {
+  flex: none;
+  inline-size: 2rem;
+  block-size: 2rem;
+}
+
+.bruma-site__user {
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin: 0;
+}
+
+.bruma-site__avatar {
+  display: grid;
+  flex: none;
+  place-items: center;
+  inline-size: 2.35rem;
+  block-size: 2.35rem;
+  border-radius: 50%;
+  background: var(--forest-dark);
+  color: #fff;
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.bruma-site__user-text {
+  display: grid;
+  font-size: 0.9375rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+.bruma-site__user-text span {
+  color: var(--ink-soft);
+  font-size: 0.8125rem;
+  font-weight: 400;
+}
+
+/* Resumen superior del proyecto. */
+.bruma-site__summary {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
+  gap: 0.85rem;
+  margin: 0 0 1.75rem;
+  padding: 0;
+  list-style: none;
+}
+
+.bruma-site__summary li {
+  display: grid;
+  gap: 0.2rem;
+  padding: 0.95rem 1.15rem;
+  border: 1px solid var(--line);
+  border-radius: 0.9rem;
+  background: #fff;
+}
+
+.bruma-site__summary li:first-child {
+  border-color: #a9d5ca;
+  background: var(--mint-soft);
+}
+
+.bruma-site__summary-label {
+  color: var(--ink-soft);
+  font-size: 0.875rem;
+}
+
+.bruma-site__summary-value {
+  color: var(--ink);
+  font-family: var(--font-display);
+  font-variation-settings: var(--font-display-settings);
+  font-size: 1.3125rem;
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+/* Bloques tras el treegrid. */
+.bruma-site__more {
+  display: grid;
+  gap: clamp(2.5rem, 5vw, 3.75rem);
+  margin-block-start: clamp(2.5rem, 5vw, 3.75rem);
+}
+
+.bruma-site__more h2 {
+  margin: 0 0 1rem;
+  color: var(--forest-dark);
+  font-family: var(--font-display);
+  font-variation-settings: var(--font-display-settings);
+  font-size: clamp(1.375rem, 1.1rem + 0.8vw, 1.75rem);
+  font-weight: 600;
+  line-height: 1.2;
+}
+
+.bruma-site__milestones {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.bruma-site__milestone {
+  display: grid;
+  gap: 0.4rem;
+  align-content: start;
+  padding: 1.25rem;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: #fff;
+}
+
+.bruma-site__milestone--active {
+  border-color: #93c9bb;
+  background: #f4fbf9;
+}
+
+.bruma-site__milestone h3 {
+  margin: 0;
+  color: var(--ink);
+  font-size: 1.0625rem;
+  font-weight: 700;
+}
+
+.bruma-site__milestone p {
+  margin: 0;
+  color: var(--ink-soft);
+  font-size: 0.9375rem;
+}
+
+.bruma-site__milestone .bruma-site__milestone-tag {
+  justify-self: start;
+  padding: 0.1rem 0.6rem;
+  border-radius: 999px;
+  background: var(--mint-soft);
+  color: var(--forest-dark);
+  font-size: 0.8125rem;
+  font-weight: 700;
+}
+
+.bruma-site__milestone--done .bruma-site__milestone-tag {
+  background: #dff3e8;
+  color: #14532d;
+}
+
+.bruma-site__milestone--pending .bruma-site__milestone-tag {
+  background: #eef2f1;
+  color: var(--ink-soft);
+}
+
+.bruma-site__panels {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr));
+  gap: 1.25rem;
+}
+
+.bruma-site__panel {
+  display: flex;
+  flex-direction: column;
+  gap: 0.9rem;
+  padding: 1.5rem;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: #fff;
+}
+
+.bruma-site__panel h2 {
+  margin-block-end: 0.15rem;
+  font-size: 1.3125rem;
+}
+
+.bruma-site__activity,
+.bruma-site__team {
+  display: grid;
+  gap: 0.85rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.bruma-site__activity p {
+  margin: 0;
+  font-size: 0.9375rem;
+}
+
+.bruma-site__activity-meta {
+  color: var(--ink-soft);
+  margin-block-end: 0.2rem;
+}
+
+.bruma-site__team li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.bruma-site__activity li + li {
+  padding-block-start: 0.85rem;
+  border-block-start: 1px solid var(--line);
+}
+
+.bruma-site__team li > span:last-child {
+  display: grid;
+  line-height: 1.25;
+}
+
+.bruma-site__member-badge {
+  display: grid;
+  flex: none;
+  place-items: center;
+  inline-size: 2.25rem;
+  block-size: 2.25rem;
+  border-radius: 50%;
+  background: var(--mint-soft);
+  color: var(--forest-dark);
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.bruma-site__member-role {
+  color: var(--ink-soft);
+  font-size: 0.875rem;
+}
+
+.bruma-site__download {
+  margin: auto 0 0;
+  padding-block-start: 0.5rem;
+}
+
+.treegrid-site .bruma-site__cta {
+  display: inline-flex;
+  align-items: center;
+  min-block-size: 2.75rem;
+  padding: 0.5rem 1.15rem;
+  border-radius: 0.65rem;
+  background: var(--forest);
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.treegrid-site .bruma-site__cta:hover {
+  background: var(--forest-dark);
+}
+
+/* Pie de página. */
+.bruma-site__footer {
+  margin-block-start: 3rem;
+  padding: 2.5rem clamp(1rem, 4vw, 3rem) 1.75rem;
+  border-block-start: 1px solid var(--line);
+  background: var(--forest-dark);
+  color: #dbeae7;
+}
+
+.treegrid-site .bruma-site__footer a {
+  color: #fff;
+}
+
+.treegrid-site .bruma-site__footer a:hover {
+  color: #99f6e4;
+}
+
+.treegrid-site .bruma-site__footer :focus-visible {
+  outline-color: #99f6e4;
+}
+
+.bruma-site__footer-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  gap: 2rem;
+  max-inline-size: 64rem;
+  margin-inline: auto;
+}
+
+.bruma-site__footer-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin: 0 0 0.6rem;
+  color: #fff;
+  font-family: var(--font-display);
+  font-variation-settings: var(--font-display-settings);
+  font-size: 1.25rem;
+  font-weight: 600;
+}
+
+.bruma-site__footer-text,
+.bruma-site__address {
+  margin: 0 0 0.75rem;
+  font-size: 0.9375rem;
+  font-style: normal;
+  line-height: 1.5;
+}
+
+.bruma-site__footer-nav {
+  display: grid;
+  align-content: start;
+  gap: 0.5rem;
+}
+
+.bruma-site__footer-title {
+  margin: 0 0 0.25rem;
+  color: #99f6e4;
+  font-size: 0.875rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+}
+
+.bruma-site__legal {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.75rem 1.5rem;
+  max-inline-size: 64rem;
+  margin: 2rem auto 0;
+  padding-block-start: 1.25rem;
+  border-block-start: 1px solid #245f5a;
+  font-size: 0.875rem;
+}
+
+.bruma-site__legal p {
+  margin: 0;
+}
+
+.bruma-site__legal-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}

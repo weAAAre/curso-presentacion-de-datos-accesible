@@ -1,0 +1,340 @@
+/* Estudio Bruma: estudio de diseño y accesibilidad. Verde bosque y menta suave. */
+.treegrid-site {
+  --forest: #134e4a;
+  --forest-dark: #0c3734;
+  --mint: #cce7df;
+  --mint-soft: #e6f4f0;
+  --tree-guide: #9bc4b9;
+  --ink: #102422;
+  --ink-soft: #485e5c;
+  --line: #d4e2df;
+  --page: #f5f8f7;
+
+  min-block-size: 100vh;
+  background: var(--page);
+  color: var(--ink);
+  font-family: var(--font-body);
+  font-size: 1.0625rem;
+  line-height: 1.55;
+}
+
+.treegrid-site a {
+  color: var(--forest);
+  font-weight: 700;
+  text-underline-offset: 0.25em;
+}
+
+.treegrid-site a:hover {
+  color: var(--forest-dark);
+}
+
+.treegrid-site :focus-visible {
+  outline: 3px solid var(--forest);
+  outline-offset: 3px;
+}
+
+.treegrid-site__header {
+  border-block-end: 1px solid var(--line);
+  background: #fff;
+}
+
+.treegrid-site__topbar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.5rem 1.5rem;
+  padding: 0.45rem clamp(1rem, 4vw, 3rem);
+  background: var(--forest-dark);
+  color: #e2f2ef;
+  font-size: 0.875rem;
+}
+
+.treegrid-site__topbar p {
+  margin: 0;
+}
+
+.treegrid-site__client-tag {
+  padding: 0.1rem 0.6rem;
+  border-radius: 999px;
+  background: #1b645f;
+  color: #fff;
+  font-size: 0.8125rem;
+  font-weight: 700;
+}
+
+.treegrid-site__header-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem 1.5rem;
+  max-inline-size: 64rem;
+  margin-inline: auto;
+  padding: 1rem clamp(1rem, 4vw, 3rem);
+}
+
+.treegrid-site__brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.65rem;
+  margin: 0;
+  color: var(--forest-dark);
+  font-family: var(--font-display);
+  font-variation-settings: var(--font-display-settings);
+  font-size: 1.375rem;
+  font-weight: 600;
+}
+
+.treegrid-site__nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.25rem;
+}
+
+.treegrid-site .treegrid-site__nav a {
+  color: var(--ink);
+  text-decoration: none;
+}
+
+.treegrid-site .treegrid-site__nav a[aria-current="page"] {
+  color: var(--forest);
+  text-decoration: underline;
+  text-decoration-thickness: 3px;
+  text-underline-offset: 0.4em;
+}
+
+.treegrid-site .treegrid-site__nav a:hover {
+  color: var(--forest);
+  text-decoration: underline;
+}
+
+.treegrid-site__main {
+  max-inline-size: 64rem;
+  margin-inline: auto;
+  padding: clamp(1.75rem, 4vw, 2.75rem) clamp(1rem, 4vw, 3rem) 0;
+}
+
+.treegrid-site__crumbs {
+  margin: 0 0 0.5rem;
+  color: var(--ink-soft);
+  font-size: 0.9375rem;
+}
+
+.treegrid-site h1 {
+  margin: 0 0 0.5rem;
+  color: var(--forest-dark);
+  font-family: var(--font-display);
+  font-variation-settings: var(--font-display-settings);
+  font-size: clamp(1.875rem, 1.1rem + 2.4vw, 2.75rem);
+  font-weight: 600;
+  line-height: 1.12;
+}
+
+.treegrid-site__intro {
+  margin: 0 0 1.25rem;
+  max-inline-size: 50rem;
+  color: var(--ink-soft);
+}
+
+.treegrid-site__status {
+  min-block-size: 1.6em;
+  margin: 0 0 0.5rem;
+  color: var(--forest-dark);
+  font-weight: 700;
+}
+
+.treegrid-site__frame {
+  max-inline-size: 100%;
+  overflow-x: auto;
+  border: 1px solid var(--line);
+  border-radius: 1rem;
+  background: #fff;
+  box-shadow: 0 2px 10px rgb(12 55 52 / 0.05);
+}
+
+.treegrid-site__table {
+  inline-size: 100%;
+  min-inline-size: 42rem;
+  border-collapse: collapse;
+}
+
+.treegrid-site__table caption {
+  padding: 1.15rem 1.25rem 0.65rem;
+  color: var(--forest-dark);
+  font-family: var(--font-display);
+  font-variation-settings: var(--font-display-settings);
+  font-size: 1.375rem;
+  font-weight: 600;
+  text-align: start;
+}
+
+.treegrid-site__table th,
+.treegrid-site__table td {
+  min-block-size: 2.75rem;
+  padding: 0.7rem 1rem;
+  border-block-end: 1px solid var(--line);
+  text-align: start;
+  vertical-align: middle;
+}
+
+.treegrid-site__table thead th {
+  border-block-end: 2px solid #b8d3cd;
+  background: var(--mint-soft);
+  color: var(--forest-dark);
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+
+.treegrid-site__table tbody tr:last-child > * {
+  border-block-end: 0;
+}
+
+.treegrid-site__table tbody tr:focus-visible,
+.treegrid-site__table tbody th:focus-visible,
+.treegrid-site__table tbody td:focus-visible {
+  position: relative;
+  z-index: 2;
+  outline: 3px solid var(--forest);
+  outline-offset: -3px;
+  background: #fdf6dc;
+}
+
+/* Jerarquía visual inequívoca por nivel con guías de árbol. */
+.treegrid-site__table .treegrid-site__name-cell {
+  position: relative;
+  padding-inline: 1.25rem 1rem;
+  font-weight: 700;
+}
+
+.treegrid-site__row--level-1 {
+  background: #f3f9f7;
+}
+
+.treegrid-site__row--level-2 .treegrid-site__name-cell {
+  padding-inline-start: 3.75rem;
+}
+
+.treegrid-site__row--level-2.treegrid-site__row--folder {
+  background: #f9fcfb;
+}
+
+.treegrid-site__row--level-2 .treegrid-site__name-cell::before {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-start: 1.95rem;
+  inline-size: 1.2rem;
+  block-size: 52%;
+  border-inline-start: 2px solid var(--tree-guide);
+  border-block-end: 2px solid var(--tree-guide);
+  border-end-start-radius: 0.35rem;
+  content: "";
+}
+
+.treegrid-site__row--level-3 .treegrid-site__name-cell {
+  padding-inline-start: 6.25rem;
+  font-weight: 400;
+}
+
+.treegrid-site__row--level-3 .treegrid-site__name-cell::after {
+  position: absolute;
+  inset-block: 0;
+  inset-inline-start: 1.95rem;
+  border-inline-start: 2px solid var(--tree-guide);
+  content: "";
+}
+
+.treegrid-site__row--level-3 .treegrid-site__name-cell::before {
+  position: absolute;
+  inset-block-start: 0;
+  inset-inline-start: 4.45rem;
+  inline-size: 1.2rem;
+  block-size: 52%;
+  border-inline-start: 2px solid var(--tree-guide);
+  border-block-end: 2px solid var(--tree-guide);
+  border-end-start-radius: 0.35rem;
+  content: "";
+}
+
+.treegrid-site__row--file .treegrid-site__name-cell {
+  font-weight: 400;
+}
+
+.treegrid-site__name-wrap {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+}
+
+.treegrid-site__caret {
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  inline-size: 1.5rem;
+  block-size: 1.5rem;
+  border: 1.5px solid var(--forest);
+  border-radius: 0.35rem;
+  background: #fff;
+  color: var(--forest-dark);
+  font-weight: 700;
+  line-height: 1;
+}
+
+.treegrid-site__row--level-2 .treegrid-site__caret {
+  border-color: var(--forest-dark);
+  background: var(--mint-soft);
+}
+
+.treegrid-site__caret--clickable {
+  cursor: pointer;
+}
+
+.treegrid-site__glyph {
+  flex: none;
+  inline-size: 1.15rem;
+  block-size: 1.15rem;
+}
+
+.treegrid-site__glyph--folder {
+  fill: var(--forest);
+}
+
+.treegrid-site__glyph--subfolder {
+  fill: var(--mint);
+  stroke: var(--forest);
+  stroke-width: 1.5;
+}
+
+.treegrid-site__glyph--file {
+  fill: none;
+  stroke: var(--ink-soft);
+  stroke-width: 1.6;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.treegrid-site__kind {
+  display: inline-block;
+  padding: 0.1rem 0.55rem;
+  border-radius: 999px;
+  background: #eef3f2;
+  color: var(--ink-soft);
+  font-size: 0.875rem;
+  font-weight: 700;
+}
+
+.treegrid-site__kind--folder {
+  background: var(--mint);
+  color: var(--forest-dark);
+}
+
+.treegrid-site__kind--subfolder {
+  background: var(--mint-soft);
+  color: var(--forest);
+}
+
+.treegrid-site__more-link {
+  margin-block-start: 1rem;
+}

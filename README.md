@@ -25,6 +25,7 @@ Cada ejemplo es la web de una empresa ficticia que con ratón funciona bien y es
 | 5.1     | Horario de clases de un polideportivo          | [`src/examples/5.1-horario`](./src/examples/5.1-horario)             | `/horario/`       |
 | 5.2     | Reserva de pistas de pádel                     | [`src/examples/5.2-pistas`](./src/examples/5.2-pistas)               | `/pistas/`        |
 | 5.3     | Suscripciones de un quiosco digital            | [`src/examples/5.3-suscripciones`](./src/examples/5.3-suscripciones) | `/suscripciones/` |
+| 5.4     | Documentos de un proyecto en carpetas          | [`src/examples/5.4-carpetas`](./src/examples/5.4-carpetas)           | `/carpetas/`      |
 
 ## Cómo usarlo
 
